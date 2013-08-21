@@ -38,6 +38,7 @@ Here are some resources to help scientists learn about programming.
 * [Dynamic Linear Models with R](http://link.springer.com/book/10.1007/b135794/page/1)
 
 ### Domain specific
+* [Applied Spatial Data Analysis with R](http://link.springer.com/book/10.1007/978-1-4614-7618-4/page/1)
 * [Spatial Data Analysis in Ecology and Agriculture using R](http://www.crcnetbase.com/isbn/978-1-4398-1913-5)
 * [Forest Analytics with R](http://link.springer.com/book/10.1007/978-1-4419-7762-5/page/1)
 * [Numerical Ecology with R](http://link.springer.com/book/10.1007/978-1-4419-7976-6/page/1)
