@@ -18,7 +18,6 @@ Here are some resources to help scientists learn about programming.
 * [Artificial Neural Networks](http://link.springer.com/book/10.1007/978-1-60327-101-1/page/1)
 * [Statistics is Easy](http://www.morganclaypool.com/doi/abs/10.2200/S00295ED1V01Y201009MAS008)
 
-***
 
 ## R
 
@@ -52,12 +51,8 @@ Here are some resources to help scientists learn about programming.
 * [Advances in Social Science Research Using R](http://link.springer.com/book/10.1007/978-1-4419-1764-5/page/1)
 
 
-***
-
 ## Bash/Unix
 
-
-***
 
 ## Matlab
 Matlab is a programming language popular amongst engineers for it's built-in matrix mathematics and scientific/engineering toolkits.  It is commercial software and does require a license to run.  If you're looking for open access to models and code with collaborators all over the world, Python might be a better choice.
@@ -70,7 +65,5 @@ Matlab is a programming language popular amongst engineers for it's built-in mat
 * [Scientific Programming with MATLAB and Octave](http://link.springer.com/book/10.1007/978-3-642-12430-3)
 * [Scientific Computing with MATLAB](http://link.springer.com/book/10.1007/978-3-642-59339-0)
 
-
-***
 
 ## Go
