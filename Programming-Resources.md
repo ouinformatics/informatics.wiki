@@ -3,10 +3,12 @@ Here are some resources to help scientists learn about programming.
 ## Python
 
 ### Books
+
 #### Python 2.x
 * [A Primer on Scientific Programming with Python](http://link.springer.com/book/10.1007/978-3-642-30293-0/page/1)
 * [Python Programming Fundamentals](http://link.springer.com/book/10.1007/978-1-84996-537-8/page/1)
 * [Pro Python](http://link.springer.com/book/10.1007/978-1-4302-2758-8/page/1)
+
 #### Python 3
 * [Python 3 for Absolute Beginners](http://link.springer.com/book/10.1007/978-1-4302-1633-9/)
 
