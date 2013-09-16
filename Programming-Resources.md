@@ -1,4 +1,5 @@
-Here are some resources to help scientists learn about programming.
+Here are some resources to help scientists learn about programming.  Most of these should be freely available ebooks to researchers at The University of Oklahoma.
+
 # Languages
 ## Python
 
