@@ -3,6 +3,7 @@ Welcome to the informatics wiki!
 
 ### References 
 * [[Programming Resources]]
+* [[UNIX Links]]
 
 ### Informatics Services
 
