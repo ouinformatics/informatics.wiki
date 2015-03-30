@@ -42,4 +42,5 @@ Some of the tools and open source projects we use most in our tool stack are:
 * [[Spark]] - Big Data processing in-memory
 * [[Mesos]] - Operating system for your data/center/cluster
 
-
+## Digital Humanities
+* [[Text Analysis]]
