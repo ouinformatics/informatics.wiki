@@ -46,8 +46,10 @@ Some of the tools and open source projects we use most in our tool stack are:
 
 ## Portfolio
 * [[MGMIC]]
+* [[EcoPad]]
 * [[Oklahoma Water Survey]]
 * [[Oklahoma Biological Survey]]
+* [[EOMF]] - Earth Observation Modeling Facility
 * [[TAGS]] - Totally Awesome Geolocator Service
 
 
