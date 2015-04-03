@@ -11,9 +11,9 @@ We're evangelists for low-cost/no-cost open source tools. We're constantly surve
 We provide periodic training activities for OU researchers, their students and collaborators. These include, but are not limited to:
 
 * [Software Carpentry](http://www.software-carpentry.org)
-* Git and GitHub for collaboration
-* Custom Course modules
-* Cloud Computing
+* [[Git and GitHub for collaboration]]
+* Custom Course modules and Labs
+* [[Cloud Computing]]
 * Guest lecturing
 
 ### References 
@@ -25,11 +25,17 @@ We provide periodic training activities for OU researchers, their students and c
 * [[Task Queue]] - Web APIs for scientific code
 * [[Data Catalog]] - Metadata and data access 
 * [[OU Research Cloud]] - Virtual Machines for scientific workloads.
-* [[Hadoop]] - 
+
+### Informatics Labs 
+These are some experimental projects we're working on that may turn into service offerings in the future
+
+* [[Docker]]
+* [[Hadoop]] 
+* [[Spark]] - Big Data processing in-memory
+* [[Mesos]] - Operating system for your data/center/cluster
 
 
 ## General Tool stack
-
 Some of the tools and open source projects we use most in our tool stack are:
 
 * [[Python]] - 
@@ -38,10 +44,15 @@ Some of the tools and open source projects we use most in our tool stack are:
 * [[Postgresql]] - Relational Database
 * [[Django Restful]] - A Python Django interface for rapidly building RESTful web APIs.
 
+## Portfolio
+* [[MGMIC]]
+* [[Oklahoma Water Survey]]
+* [[Oklahoma Biological Survey]]
+* [[TAGS]] - Totally Awesome Geolocator Service
 
-## Emerging tools of interest
-* [[Spark]] - Big Data processing in-memory
-* [[Mesos]] - Operating system for your data/center/cluster
 
-## Digital Humanities
+## Tools
+
+### Digital Humanities
 * [[Text Analysis]]
+
