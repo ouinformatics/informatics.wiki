@@ -11,8 +11,9 @@ We're evangelists for low-cost/no-cost open source tools. We're constantly surve
 We provide periodic training activities for OU researchers, their students and collaborators. These include, but are not limited to:
 
 * [Software Carpentry](http://www.software-carpentry.org)
-* Git
+* Git and GitHub for collaboration
 * Custom Course modules
+* Cloud Computing
 * Guest lecturing
 
 ### References 
