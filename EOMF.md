@@ -1,0 +1,1 @@
+Work with the Earth Observation Modeling Facility is consultative and has been to integrate [[celery]] into the web services, enabling a more loosely coupled architecture that is resilient to individual hardware failures. Also worked to develop [[GRASS GIS]] [workflows](https://github.com/eomf/CongoAnalysis) for specific analyses.
