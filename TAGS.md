@@ -1,0 +1,1 @@
+The [Totally Awesome Geolocator Service](http://tags.animalmigration.org) enables researchers using [light level geologgers](http://animalmigration.org/geolocation/index.htm) to rapidly analyze data coming back from recovered loggers. 
