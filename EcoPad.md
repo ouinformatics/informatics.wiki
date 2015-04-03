@@ -1,0 +1,2 @@
+
+* [EcoPad](http://production.cybercommons.org/teco/) - Modeling various TECO models using web interfaces and asynchronous task queues. This project was supported by the [[cybercommons]] for ecological informatics. We use [[python]] and [[celery]] to wrap [teco](http://ecolab.ou.edu/?ecopad).
