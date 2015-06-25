@@ -60,4 +60,5 @@ Some of the tools and open source projects we use most in our tool stack are:
 
 ### Digital Humanities
 * [[Text Analysis]]
+* [[Optical Character Recognition - OCR]] 
 
