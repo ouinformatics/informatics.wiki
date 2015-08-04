@@ -38,7 +38,8 @@ These are some experimental projects we're working on that may turn into service
 ## General Tool stack
 Some of the tools and open source projects we use most in our tool stack are:
 
-* [[Python]] - 
+* [[Python]] - A general purpose programming language with excellent capabilities. 
+* [[Statistics]] - Tools for statistical analysis
 * [[Celery]] - Python niceties for async task queueing
 * [[MongoDB]] - NoSQL Database
 * [[Postgresql]] - Relational Database
