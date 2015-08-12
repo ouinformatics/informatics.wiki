@@ -14,6 +14,7 @@
 
 ### awk
 * [Digital Ocean Tutorial](https://www.digitalocean.com/community/tutorials/how-to-use-the-awk-language-to-manipulate-text-in-linux)
+* [Grymoire Tutorial](http://www.grymoire.com/Unix/Awk.html)
 
 ### sed
 * [Digital Ocean Tutorial](https://www.digitalocean.com/community/tutorials/the-basics-of-using-the-sed-stream-editor-to-manipulate-text-in-linux)
